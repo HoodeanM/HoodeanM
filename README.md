@@ -1,8 +1,7 @@
 [readme.md](https://github.com/user-attachments/files/35482418/readme.md)
 
 # Hoodean Malekzadeh, Ph.D., P.Eng.
-Earthquake Engineering PhD.
-| Tehran Construction Engineering Organization (P.Eng.) [Google Scholar](https://scholar.google.com/citations?user=qeJzJD8AAAAJ&hl=en) | [ORCID](https://orcid.org/0000-0001-6873-640X) | [LinkedIn](https://www.linkedin.com/in/hoodean/) | [ResearchGate](https://www.researchgate.net/profile/Hoodean-Malekzadeh)
+Earthquake Engineering PhD.| Tehran Construction Engineering Organization (P.Eng.)| [Google Scholar](https://scholar.google.com/citations?user=qeJzJD8AAAAJ&hl=en) | [ORCID](https://orcid.org/0000-0001-6873-640X) | [LinkedIn](https://www.linkedin.com/in/hoodean/) | [ResearchGate](https://www.researchgate.net/profile/Hoodean-Malekzadeh)
 
 **Senior Researcher**, Structural Engineering Research Center, [IIEES](https://www.iiees.ac.ir/en/)  
 **Computational Mechanics · Nonlinear Finite-Element Analysis · Sensitivity & Surrogate Modeling · Seismic Hazard & Risk**
