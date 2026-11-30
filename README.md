@@ -3,6 +3,7 @@
 # Hoodean Malekzadeh, Ph.D., P.Eng.
 Earthquake Engineering PhD.
 | Tehran Construction Engineering Organization (P.Eng.)
+Google Scholar | ORCID | LinkedIn | ResearchGate
 
 **Senior Researcher**, Structural Engineering Research Center, [IIEES](https://www.iiees.ac.ir/en/)  
 **Computational Mechanics · Nonlinear Finite-Element Analysis · Sensitivity & Surrogate Modeling · Seismic Hazard & Risk**
